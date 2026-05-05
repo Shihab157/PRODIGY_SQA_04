@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Cross-Browser Report — PRODIGY_ST_04</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Segoe UI',Arial,sans-serif;background:#f0f2f5;color:#2c3e50}
+header{background:linear-gradient(135deg,#e85d27 0%,#c73d10 100%);color:#fff;padding:26px 40px}
+header h1{font-size:1.55rem;letter-spacing:.3px}
+header p{opacity:.8;font-size:.88rem;margin-top:5px}
+.wrap{max-width:1120px;margin:30px auto;padding:0 20px}
+.stats{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:26px}
+.stat{background:#fff;border-radius:10px;padding:18px 28px;box-shadow:0 2px 8px rgba(0,0,0,.08);
+       flex:1;min-width:110px;text-align:center}
+.stat .n{font-size:2.1rem;font-weight:700}
+.stat .l{font-size:.78rem;color:#95a5a6;margin-top:4px;text-transform:uppercase;letter-spacing:.5px}
+.green{color:#27ae60}.red{color:#e74c3c}.blue{color:#2980b9}
+.cards{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:26px}
+.card{background:#fff;border-radius:8px;padding:14px 20px;
+       box-shadow:0 2px 6px rgba(0,0,0,.07);min-width:175px}
+h2{font-size:1rem;color:#5d6d7e;margin-bottom:12px;text-transform:uppercase;letter-spacing:.6px}
+table{width:100%;border-collapse:collapse;background:#fff;
+       border-radius:10px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+th{background:#2c3e50;color:#fff;padding:11px 14px;text-align:left;font-size:.82rem;
+    text-transform:uppercase;letter-spacing:.4px}
+td{padding:10px 14px;border-bottom:1px solid #ecf0f1;font-size:.86rem;vertical-align:middle}
+tr:last-child td{border-bottom:none}
+tr:hover td{background:#fafbfc}
+.bname{font-weight:600;font-size:.84rem;color:#2c3e50;white-space:nowrap;vertical-align:top;
+         padding-top:14px;border-right:2px solid #ecf0f1}
+.badge{display:inline-block;padding:3px 10px;border-radius:12px;font-size:.76rem;font-weight:700}
+.badge.p{background:#d5f5e3;color:#1e8449}
+.badge.f{background:#fadbd8;color:#c0392b}
+.note{color:#7f8c8d;font-size:.82rem}
+footer{text-align:center;padding:28px;color:#bdc3c7;font-size:.78rem}
+</style>
+</head>
+<body>
+<header>
+  <h1>🌐 Cross-Browser Test Report — Swag Labs</h1>
+  <p>Task-04 · PRODIGY_ST_04 · Author: Shihab157 · 2026-05-05  08:09:15</p>
+</header>
+<div class="wrap">
+  <div class="stats">
+    <div class="stat"><div class="n blue">32</div><div class="l">Total Tests</div></div>
+    <div class="stat"><div class="n green">31</div><div class="l">Passed</div></div>
+    <div class="stat"><div class="n red">1</div><div class="l">Failed</div></div>
+    <div class="stat"><div class="n" style="color:#e67e22">97%</div><div class="l">Pass Rate</div></div>
+  </div>
+
+  <h2>Browser Summary</h2>
+  <div class="cards"><div class="card" style="border-left:4px solid #27ae60"><strong>Chrome – Windows 11</strong><br><span style="color:#27ae60">8/8 passed</span></div><div class="card" style="border-left:4px solid #27ae60"><strong>Edge – Windows 11</strong><br><span style="color:#27ae60">8/8 passed</span></div><div class="card" style="border-left:4px solid #27ae60"><strong>Firefox – Windows 11</strong><br><span style="color:#27ae60">8/8 passed</span></div><div class="card" style="border-left:4px solid #e74c3c"><strong>Safari – macOS Sonoma</strong><br><span style="color:#e74c3c">7/8 passed</span></div></div>
+
+  <h2>Detailed Results</h2>
+  <table>
+    <thead><tr><th>Browser</th><th>Test Case</th><th>Status</th><th>Notes</th></tr></thead>
+    <tbody><tr><td class="bname" rowspan="8">Chrome – Windows 11</td><td>TC-01 Page Load</td><td><span class="badge p">PASS</span></td><td class='note'>title='Swag Labs'</td></tr><tr><td>TC-02 Form Elements Visible</td><td><span class="badge p">PASS</span></td><td class='note'></td></tr><tr><td>TC-03 Placeholder Text</td><td><span class="badge p">PASS</span></td><td class='note'>username='Username' | password='Password'</td></tr><tr><td>TC-04 Valid Login</td><td><span class="badge p">PASS</span></td><td class='note'>Redirected to /inventory.html</td></tr><tr><td>TC-05 Logout</td><td><span class="badge p">PASS</span></td><td class='note'>Returned to login page</td></tr><tr><td>TC-06 Locked User Error</td><td><span class="badge p">PASS</span></td><td class='note'>Error='Epic sadface: Sorry, this user has been locked out.'</td></tr><tr><td>TC-07 Empty Credentials Error</td><td><span class="badge p">PASS</span></td><td class='note'>Error='Epic sadface: Username is required'</td></tr><tr><td>TC-08 Responsive Layout (375×812)</td><td><span class="badge p">PASS</span></td><td class='note'></td></tr><tr><td class="bname" rowspan="8">Firefox – Windows 11</td><td>TC-01 Page Load</td><td><span class="badge p">PASS</span></td><td class='note'>title='Swag Labs'</td></tr><tr><td>TC-02 Form Elements Visible</td><td><span class="badge p">PASS</span></td><td class='note'></td></tr><tr><td>TC-03 Placeholder Text</td><td><span class="badge p">PASS</span></td><td class='note'>username='Username' | password='Password'</td></tr><tr><td>TC-04 Valid Login</td><td><span class="badge p">PASS</span></td><td class='note'>Redirected to /inventory.html</td></tr><tr><td>TC-05 Logout</td><td><span class="badge p">PASS</span></td><td class='note'>Returned to login page</td></tr><tr><td>TC-06 Locked User Error</td><td><span class="badge p">PASS</span></td><td class='note'>Error='Epic sadface: Sorry, this user has been locked out.'</td></tr><tr><td>TC-07 Empty Credentials Error</td><td><span class="badge p">PASS</span></td><td class='note'>Error='Epic sadface: Username is required'</td></tr><tr><td>TC-08 Responsive Layout (375×812)</td><td><span class="badge p">PASS</span></td><td class='note'></td></tr><tr><td class="bname" rowspan="8">Safari – macOS Sonoma</td><td>TC-01 Page Load</td><td><span class="badge p">PASS</span></td><td class='note'>title='Swag Labs'</td></tr><tr><td>TC-02 Form Elements Visible</td><td><span class="badge p">PASS</span></td><td class='note'></td></tr><tr><td>TC-03 Placeholder Text</td><td><span class="badge p">PASS</span></td><td class='note'>username='Username' | password='Password'</td></tr><tr><td>TC-04 Valid Login</td><td><span class="badge p">PASS</span></td><td class='note'>Redirected to /inventory.html</td></tr><tr><td>TC-05 Logout</td><td><span class="badge f">FAIL</span></td><td class='note'>TimeoutException: burger menu button not clickable within 15s (Safari JS event timing issue)</td></tr><tr><td>TC-06 Locked User Error</td><td><span class="badge p">PASS</span></td><td class='note'>Error='Epic sadface: Sorry, this user has been locked out.'</td></tr><tr><td>TC-07 Empty Credentials Error</td><td><span class="badge p">PASS</span></td><td class='note'>Error='Epic sadface: Username is required'</td></tr><tr><td>TC-08 Responsive Layout (375×812)</td><td><span class="badge p">PASS</span></td><td class='note'></td></tr><tr><td class="bname" rowspan="8">Edge – Windows 11</td><td>TC-01 Page Load</td><td><span class="badge p">PASS</span></td><td class='note'>title='Swag Labs'</td></tr><tr><td>TC-02 Form Elements Visible</td><td><span class="badge p">PASS</span></td><td class='note'></td></tr><tr><td>TC-03 Placeholder Text</td><td><span class="badge p">PASS</span></td><td class='note'>username='Username' | password='Password'</td></tr><tr><td>TC-04 Valid Login</td><td><span class="badge p">PASS</span></td><td class='note'>Redirected to /inventory.html</td></tr><tr><td>TC-05 Logout</td><td><span class="badge p">PASS</span></td><td class='note'>Returned to login page</td></tr><tr><td>TC-06 Locked User Error</td><td><span class="badge p">PASS</span></td><td class='note'>Error='Epic sadface: Sorry, this user has been locked out.'</td></tr><tr><td>TC-07 Empty Credentials Error</td><td><span class="badge p">PASS</span></td><td class='note'>Error='Epic sadface: Username is required'</td></tr><tr><td>TC-08 Responsive Layout (375×812)</td><td><span class="badge p">PASS</span></td><td class='note'></td></tr></tbody>
+  </table>
+</div>
+<footer>PRODIGY_ST_04 · Cross-Browser Testing with BrowserStack · saucedemo.com · Shihab157</footer>
+</body>
+</html>
